@@ -1,6 +1,6 @@
 // Service worker. Page : réseau d'abord (une correction publiée arrive dès la 1re ouverture), cache en secours
 // après 3 s ou hors ligne. Autres fichiers : cache d'abord. Ne touche jamais aux données de jeu.
-const CACHE = 'avent-86b9cd9b65';
+const CACHE = 'avent-754889774b';
 const SHELL = ['./', './index.html', './manifest.webmanifest', './icon-180.png', './icon-192.png', './icon-512.png'];
 const PAGE_TIMEOUT_MS = 3000;
 
